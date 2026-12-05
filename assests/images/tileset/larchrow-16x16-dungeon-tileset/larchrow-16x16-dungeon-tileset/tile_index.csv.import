@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c1c5tlnpykxg4"
+
+[deps]
+
+files=["res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.name.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.column.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.row.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.category.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.group.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.solid.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.animation.translation"]
+
+source_file="res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.csv"
+dest_files=["res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.name.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.column.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.row.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.category.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.group.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.solid.translation", "res://assests/images/tileset/larchrow-16x16-dungeon-tileset/larchrow-16x16-dungeon-tileset/tile_index.animation.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

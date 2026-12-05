@@ -1,0 +1,5531 @@
+{
+ "pack": "Larchrow 16x16 Dungeon Tileset",
+ "tile_size": 16,
+ "columns": 16,
+ "rows": 23,
+ "tile_count": 309,
+ "animations": {
+  "pool_water_15": {
+   "frames": [
+    "pool_water_15",
+    "pool_water_15_f1"
+   ],
+   "ms": 420
+  },
+  "pool_acid_15": {
+   "frames": [
+    "pool_acid_15",
+    "pool_acid_15_f1"
+   ],
+   "ms": 380
+  },
+  "pool_lava_15": {
+   "frames": [
+    "pool_lava_15",
+    "pool_lava_15_f1"
+   ],
+   "ms": 520
+  },
+  "spikes": {
+   "frames": [
+    "spikes",
+    "spikes_f1",
+    "spikes_f2",
+    "spikes_f3"
+   ],
+   "ms": 160
+  },
+  "fire_vent": {
+   "frames": [
+    "fire_vent",
+    "fire_vent_f1",
+    "fire_vent_f2"
+   ],
+   "ms": 140
+  },
+  "saw_trap": {
+   "frames": [
+    "saw_trap",
+    "saw_trap_f1",
+    "saw_trap_f2"
+   ],
+   "ms": 90
+  },
+  "rune_trap": {
+   "frames": [
+    "rune_trap",
+    "rune_trap_f1",
+    "rune_trap_f2"
+   ],
+   "ms": 200
+  },
+  "wall_torch": {
+   "frames": [
+    "wall_torch",
+    "wall_torch_f1",
+    "wall_torch_f2"
+   ],
+   "ms": 150
+  },
+  "brazier": {
+   "frames": [
+    "brazier",
+    "brazier_f1",
+    "brazier_f2"
+   ],
+   "ms": 140
+  },
+  "brazier_ghost": {
+   "frames": [
+    "brazier_ghost",
+    "brazier_ghost_f1",
+    "brazier_ghost_f2"
+   ],
+   "ms": 160
+  },
+  "candles": {
+   "frames": [
+    "candles",
+    "candles_f1",
+    "candles_f2"
+   ],
+   "ms": 180
+  },
+  "skull_candle": {
+   "frames": [
+    "skull_candle",
+    "skull_candle_f1",
+    "skull_candle_f2"
+   ],
+   "ms": 180
+  },
+  "mimic": {
+   "frames": [
+    "mimic",
+    "mimic_f1"
+   ],
+   "ms": 320
+  },
+  "orb_pedestal": {
+   "frames": [
+    "orb_pedestal",
+    "orb_pedestal_f1",
+    "orb_pedestal_f2"
+   ],
+   "ms": 220
+  },
+  "portal_00": {
+   "frames": [
+    "portal_00",
+    "portal_00_f1",
+    "portal_00_f2"
+   ],
+   "ms": 150
+  },
+  "portal_01": {
+   "frames": [
+    "portal_01",
+    "portal_01_f1",
+    "portal_01_f2"
+   ],
+   "ms": 150
+  },
+  "portal_10": {
+   "frames": [
+    "portal_10",
+    "portal_10_f1",
+    "portal_10_f2"
+   ],
+   "ms": 150
+  },
+  "portal_11": {
+   "frames": [
+    "portal_11",
+    "portal_11_f1",
+    "portal_11_f2"
+   ],
+   "ms": 150
+  }
+ },
+ "multi_tile_objects": {
+  "wall_dungeon": [
+   [
+    "wall_dungeon_upper",
+    "wall_dungeon_door_top",
+    "wall_dungeon_gate_top",
+    "wall_dungeon_window_top",
+    "wall_dungeon_upper_b",
+    "wall_dungeon_arch_top"
+   ],
+   [
+    "wall_dungeon",
+    "wall_dungeon_door",
+    "wall_dungeon_gate",
+    "wall_dungeon_window",
+    "wall_dungeon_b",
+    "wall_dungeon_arch"
+   ]
+  ],
+  "wall_mossy": [
+   [
+    "wall_mossy_upper",
+    "wall_mossy_door_top",
+    "wall_mossy_gate_top",
+    "wall_mossy_window_top",
+    "wall_mossy_upper_b",
+    "wall_mossy_arch_top"
+   ],
+   [
+    "wall_mossy",
+    "wall_mossy_door",
+    "wall_mossy_gate",
+    "wall_mossy_window",
+    "wall_mossy_b",
+    "wall_mossy_arch"
+   ]
+  ],
+  "wall_crypt": [
+   [
+    "wall_crypt_upper",
+    "wall_crypt_door_top",
+    "wall_crypt_gate_top",
+    "wall_crypt_window_top",
+    "wall_crypt_upper_b",
+    "wall_crypt_arch_top"
+   ],
+   [
+    "wall_crypt",
+    "wall_crypt_door",
+    "wall_crypt_gate",
+    "wall_crypt_window",
+    "wall_crypt_b",
+    "wall_crypt_arch"
+   ]
+  ],
+  "wall_castle": [
+   [
+    "wall_castle_upper",
+    "wall_castle_door_top",
+    "wall_castle_gate_top",
+    "wall_castle_window_top",
+    "wall_castle_upper_b",
+    "wall_castle_arch_top"
+   ],
+   [
+    "wall_castle",
+    "wall_castle_door",
+    "wall_castle_gate",
+    "wall_castle_window",
+    "wall_castle_b",
+    "wall_castle_arch"
+   ]
+  ],
+  "boss_door": [
+   [
+    "boss_door_00",
+    "boss_door_01"
+   ],
+   [
+    "boss_door_10",
+    "boss_door_11"
+   ]
+  ],
+  "bridge_v": [
+   [
+    "bridge_v_top"
+   ],
+   [
+    "bridge_v"
+   ],
+   [
+    "bridge_v_bottom"
+   ]
+  ],
+  "bridge_h": [
+   [
+    "bridge_h_left",
+    "bridge_h",
+    "bridge_h_right"
+   ]
+  ],
+  "skeleton": [
+   [
+    "skeleton_l",
+    "skeleton_r"
+   ]
+  ],
+  "coffin": [
+   [
+    "coffin_top"
+   ],
+   [
+    "coffin_bottom"
+   ]
+  ],
+  "coffin_open": [
+   [
+    "coffin_open_top"
+   ],
+   [
+    "coffin_open_bottom"
+   ]
+  ],
+  "sarcophagus": [
+   [
+    "sarcophagus_top"
+   ],
+   [
+    "sarcophagus_bottom"
+   ]
+  ],
+  "pillar": [
+   [
+    "pillar_top"
+   ],
+   [
+    "pillar_bottom"
+   ]
+  ],
+  "pillar_marble": [
+   [
+    "pillar_marble_top"
+   ],
+   [
+    "pillar_marble_bottom"
+   ]
+  ],
+  "statue_knight": [
+   [
+    "statue_knight_top"
+   ],
+   [
+    "statue_knight_bottom"
+   ]
+  ],
+  "throne": [
+   [
+    "throne_top"
+   ],
+   [
+    "throne_bottom"
+   ]
+  ],
+  "altar": [
+   [
+    "altar_l",
+    "altar_r"
+   ]
+  ],
+  "cage_hanging": [
+   [
+    "cage_hanging_top"
+   ],
+   [
+    "cage_hanging_bottom"
+   ]
+  ],
+  "ritual_circle": [
+   [
+    "ritual_circle_00",
+    "ritual_circle_01"
+   ],
+   [
+    "ritual_circle_10",
+    "ritual_circle_11"
+   ]
+  ],
+  "carpet_royal": [
+   [
+    "carpet_royal_00",
+    "carpet_royal_01",
+    "carpet_royal_02"
+   ],
+   [
+    "carpet_royal_10",
+    "carpet_royal_11",
+    "carpet_royal_12"
+   ],
+   [
+    "carpet_royal_20",
+    "carpet_royal_21",
+    "carpet_royal_22"
+   ]
+  ],
+  "stairs_up": [
+   [
+    "stairs_up_top"
+   ],
+   [
+    "stairs_up_bottom"
+   ]
+  ],
+  "portal": [
+   [
+    "portal_00",
+    "portal_01"
+   ],
+   [
+    "portal_10",
+    "portal_11"
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "tile_id": 0,
+   "name": "floor_dungeon_0",
+   "column": 0,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_dungeon_0",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 1,
+   "name": "floor_dungeon_1",
+   "column": 1,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_dungeon_1",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 2,
+   "name": "floor_dungeon_2",
+   "column": 2,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_dungeon_2",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 3,
+   "name": "floor_dungeon_3",
+   "column": 3,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_dungeon_3",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 4,
+   "name": "floor_brick_0",
+   "column": 4,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_brick_0",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 5,
+   "name": "floor_brick_1",
+   "column": 5,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_brick_1",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 6,
+   "name": "floor_crypt_0",
+   "column": 6,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_crypt_0",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 7,
+   "name": "floor_crypt_1",
+   "column": 7,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_crypt_1",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 8,
+   "name": "floor_castle_0",
+   "column": 8,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_castle_0",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 9,
+   "name": "floor_castle_1",
+   "column": 9,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_castle_1",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 10,
+   "name": "floor_rubble",
+   "column": 10,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_rubble",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 11,
+   "name": "floor_grate",
+   "column": 11,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_grate",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 12,
+   "name": "floor_drain",
+   "column": 12,
+   "row": 0,
+   "category": "floor",
+   "group": "floor_drain",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 16,
+   "name": "cap_dungeon_01",
+   "column": 0,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_01",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 17,
+   "name": "cap_dungeon_02",
+   "column": 1,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_02",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 18,
+   "name": "cap_dungeon_03",
+   "column": 2,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_03",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 19,
+   "name": "cap_dungeon_04",
+   "column": 3,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_04",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 20,
+   "name": "cap_dungeon_05",
+   "column": 4,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_05",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 21,
+   "name": "cap_dungeon_06",
+   "column": 5,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_06",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 22,
+   "name": "cap_dungeon_07",
+   "column": 6,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_07",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 23,
+   "name": "cap_dungeon_08",
+   "column": 7,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_08",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 24,
+   "name": "cap_dungeon_09",
+   "column": 8,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_09",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 25,
+   "name": "cap_dungeon_10",
+   "column": 9,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_10",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 26,
+   "name": "cap_dungeon_11",
+   "column": 10,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_11",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 27,
+   "name": "cap_dungeon_12",
+   "column": 11,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_12",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 28,
+   "name": "cap_dungeon_13",
+   "column": 12,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_13",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 29,
+   "name": "cap_dungeon_14",
+   "column": 13,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_14",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 30,
+   "name": "cap_dungeon_15",
+   "column": 14,
+   "row": 1,
+   "category": "wall_cap",
+   "group": "cap_dungeon_15",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 32,
+   "name": "cap_crypt_01",
+   "column": 0,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_01",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 33,
+   "name": "cap_crypt_02",
+   "column": 1,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_02",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 34,
+   "name": "cap_crypt_03",
+   "column": 2,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_03",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 35,
+   "name": "cap_crypt_04",
+   "column": 3,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_04",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 36,
+   "name": "cap_crypt_05",
+   "column": 4,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_05",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 37,
+   "name": "cap_crypt_06",
+   "column": 5,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_06",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 38,
+   "name": "cap_crypt_07",
+   "column": 6,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_07",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 39,
+   "name": "cap_crypt_08",
+   "column": 7,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_08",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 40,
+   "name": "cap_crypt_09",
+   "column": 8,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_09",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 41,
+   "name": "cap_crypt_10",
+   "column": 9,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_10",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 42,
+   "name": "cap_crypt_11",
+   "column": 10,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_11",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 43,
+   "name": "cap_crypt_12",
+   "column": 11,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_12",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 44,
+   "name": "cap_crypt_13",
+   "column": 12,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_13",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 45,
+   "name": "cap_crypt_14",
+   "column": 13,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_14",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 46,
+   "name": "cap_crypt_15",
+   "column": 14,
+   "row": 2,
+   "category": "wall_cap",
+   "group": "cap_crypt_15",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 48,
+   "name": "wall_dungeon_upper",
+   "column": 0,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 49,
+   "name": "wall_dungeon_door_top",
+   "column": 1,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 50,
+   "name": "wall_dungeon_gate_top",
+   "column": 2,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 51,
+   "name": "wall_dungeon_window_top",
+   "column": 3,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 52,
+   "name": "wall_dungeon_upper_b",
+   "column": 4,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 53,
+   "name": "wall_dungeon_arch_top",
+   "column": 5,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 54,
+   "name": "wall_mossy_upper",
+   "column": 6,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 55,
+   "name": "wall_mossy_door_top",
+   "column": 7,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 56,
+   "name": "wall_mossy_gate_top",
+   "column": 8,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 57,
+   "name": "wall_mossy_window_top",
+   "column": 9,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 58,
+   "name": "wall_mossy_upper_b",
+   "column": 10,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 59,
+   "name": "wall_mossy_arch_top",
+   "column": 11,
+   "row": 3,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 60,
+   "name": "boss_door_00",
+   "column": 12,
+   "row": 3,
+   "category": "wall_face",
+   "group": "boss_door",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 61,
+   "name": "boss_door_01",
+   "column": 13,
+   "row": 3,
+   "category": "wall_face",
+   "group": "boss_door",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 64,
+   "name": "wall_dungeon",
+   "column": 0,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 65,
+   "name": "wall_dungeon_door",
+   "column": 1,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 66,
+   "name": "wall_dungeon_gate",
+   "column": 2,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 67,
+   "name": "wall_dungeon_window",
+   "column": 3,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 68,
+   "name": "wall_dungeon_b",
+   "column": 4,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 69,
+   "name": "wall_dungeon_arch",
+   "column": 5,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_dungeon",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 70,
+   "name": "wall_mossy",
+   "column": 6,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 71,
+   "name": "wall_mossy_door",
+   "column": 7,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 72,
+   "name": "wall_mossy_gate",
+   "column": 8,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 73,
+   "name": "wall_mossy_window",
+   "column": 9,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 74,
+   "name": "wall_mossy_b",
+   "column": 10,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 75,
+   "name": "wall_mossy_arch",
+   "column": 11,
+   "row": 4,
+   "category": "wall_face",
+   "group": "wall_mossy",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 76,
+   "name": "boss_door_10",
+   "column": 12,
+   "row": 4,
+   "category": "wall_face",
+   "group": "boss_door",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 77,
+   "name": "boss_door_11",
+   "column": 13,
+   "row": 4,
+   "category": "wall_face",
+   "group": "boss_door",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 80,
+   "name": "wall_crypt_upper",
+   "column": 0,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 81,
+   "name": "wall_crypt_door_top",
+   "column": 1,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 82,
+   "name": "wall_crypt_gate_top",
+   "column": 2,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 83,
+   "name": "wall_crypt_window_top",
+   "column": 3,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 84,
+   "name": "wall_crypt_upper_b",
+   "column": 4,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 85,
+   "name": "wall_crypt_arch_top",
+   "column": 5,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 86,
+   "name": "wall_castle_upper",
+   "column": 6,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 87,
+   "name": "wall_castle_door_top",
+   "column": 7,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 88,
+   "name": "wall_castle_gate_top",
+   "column": 8,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 89,
+   "name": "wall_castle_window_top",
+   "column": 9,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 90,
+   "name": "wall_castle_upper_b",
+   "column": 10,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 91,
+   "name": "wall_castle_arch_top",
+   "column": 11,
+   "row": 5,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 96,
+   "name": "wall_crypt",
+   "column": 0,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 97,
+   "name": "wall_crypt_door",
+   "column": 1,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 98,
+   "name": "wall_crypt_gate",
+   "column": 2,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 99,
+   "name": "wall_crypt_window",
+   "column": 3,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 100,
+   "name": "wall_crypt_b",
+   "column": 4,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 101,
+   "name": "wall_crypt_arch",
+   "column": 5,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_crypt",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 102,
+   "name": "wall_castle",
+   "column": 6,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 103,
+   "name": "wall_castle_door",
+   "column": 7,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 104,
+   "name": "wall_castle_gate",
+   "column": 8,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 105,
+   "name": "wall_castle_window",
+   "column": 9,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 106,
+   "name": "wall_castle_b",
+   "column": 10,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 107,
+   "name": "wall_castle_arch",
+   "column": 11,
+   "row": 6,
+   "category": "wall_face",
+   "group": "wall_castle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 112,
+   "name": "pool_water_01",
+   "column": 0,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_01",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 113,
+   "name": "pool_water_02",
+   "column": 1,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_02",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 114,
+   "name": "pool_water_03",
+   "column": 2,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_03",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 115,
+   "name": "pool_water_04",
+   "column": 3,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_04",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 116,
+   "name": "pool_water_05",
+   "column": 4,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_05",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 117,
+   "name": "pool_water_06",
+   "column": 5,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_06",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 118,
+   "name": "pool_water_07",
+   "column": 6,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_07",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 119,
+   "name": "pool_water_08",
+   "column": 7,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_08",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 120,
+   "name": "pool_water_09",
+   "column": 8,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_09",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 121,
+   "name": "pool_water_10",
+   "column": 9,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_10",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 122,
+   "name": "pool_water_11",
+   "column": 10,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_11",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 123,
+   "name": "pool_water_12",
+   "column": 11,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_12",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 124,
+   "name": "pool_water_13",
+   "column": 12,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_13",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 125,
+   "name": "pool_water_14",
+   "column": 13,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_14",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 126,
+   "name": "pool_water_15",
+   "column": 14,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_15",
+   "solid": true,
+   "animation": "pool_water_15",
+   "anim_frame": 0,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 127,
+   "name": "pool_water_15_f1",
+   "column": 15,
+   "row": 7,
+   "category": "pool",
+   "group": "pool_water_15",
+   "solid": true,
+   "animation": "pool_water_15",
+   "anim_frame": 1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 128,
+   "name": "pool_acid_01",
+   "column": 0,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_01",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 129,
+   "name": "pool_acid_02",
+   "column": 1,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_02",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 130,
+   "name": "pool_acid_03",
+   "column": 2,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_03",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 131,
+   "name": "pool_acid_04",
+   "column": 3,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_04",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 132,
+   "name": "pool_acid_05",
+   "column": 4,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_05",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 133,
+   "name": "pool_acid_06",
+   "column": 5,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_06",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 134,
+   "name": "pool_acid_07",
+   "column": 6,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_07",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 135,
+   "name": "pool_acid_08",
+   "column": 7,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_08",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 136,
+   "name": "pool_acid_09",
+   "column": 8,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_09",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 137,
+   "name": "pool_acid_10",
+   "column": 9,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_10",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 138,
+   "name": "pool_acid_11",
+   "column": 10,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_11",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 139,
+   "name": "pool_acid_12",
+   "column": 11,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_12",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 140,
+   "name": "pool_acid_13",
+   "column": 12,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_13",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 141,
+   "name": "pool_acid_14",
+   "column": 13,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_14",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 142,
+   "name": "pool_acid_15",
+   "column": 14,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_15",
+   "solid": true,
+   "animation": "pool_acid_15",
+   "anim_frame": 0,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 143,
+   "name": "pool_acid_15_f1",
+   "column": 15,
+   "row": 8,
+   "category": "pool",
+   "group": "pool_acid_15",
+   "solid": true,
+   "animation": "pool_acid_15",
+   "anim_frame": 1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 144,
+   "name": "pool_lava_01",
+   "column": 0,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_01",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 145,
+   "name": "pool_lava_02",
+   "column": 1,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_02",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 146,
+   "name": "pool_lava_03",
+   "column": 2,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_03",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 147,
+   "name": "pool_lava_04",
+   "column": 3,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_04",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 148,
+   "name": "pool_lava_05",
+   "column": 4,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_05",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 149,
+   "name": "pool_lava_06",
+   "column": 5,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_06",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 150,
+   "name": "pool_lava_07",
+   "column": 6,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_07",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 151,
+   "name": "pool_lava_08",
+   "column": 7,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_08",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 152,
+   "name": "pool_lava_09",
+   "column": 8,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_09",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 153,
+   "name": "pool_lava_10",
+   "column": 9,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_10",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 154,
+   "name": "pool_lava_11",
+   "column": 10,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_11",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 155,
+   "name": "pool_lava_12",
+   "column": 11,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_12",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 156,
+   "name": "pool_lava_13",
+   "column": 12,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_13",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 157,
+   "name": "pool_lava_14",
+   "column": 13,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_14",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 158,
+   "name": "pool_lava_15",
+   "column": 14,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_15",
+   "solid": true,
+   "animation": "pool_lava_15",
+   "anim_frame": 0,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 159,
+   "name": "pool_lava_15_f1",
+   "column": 15,
+   "row": 9,
+   "category": "pool",
+   "group": "pool_lava_15",
+   "solid": true,
+   "animation": "pool_lava_15",
+   "anim_frame": 1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 160,
+   "name": "chasm_01",
+   "column": 0,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_01",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 161,
+   "name": "chasm_02",
+   "column": 1,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_02",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 162,
+   "name": "chasm_03",
+   "column": 2,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_03",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 163,
+   "name": "chasm_04",
+   "column": 3,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_04",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 164,
+   "name": "chasm_05",
+   "column": 4,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_05",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 165,
+   "name": "chasm_06",
+   "column": 5,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_06",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 166,
+   "name": "chasm_07",
+   "column": 6,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_07",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     0,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 167,
+   "name": "chasm_08",
+   "column": 7,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_08",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 168,
+   "name": "chasm_09",
+   "column": 8,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_09",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 169,
+   "name": "chasm_10",
+   "column": 9,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_10",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 170,
+   "name": "chasm_11",
+   "column": 10,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_11",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 171,
+   "name": "chasm_12",
+   "column": 11,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_12",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 172,
+   "name": "chasm_13",
+   "column": 12,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_13",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 173,
+   "name": "chasm_14",
+   "column": 13,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_14",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     8,
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     8,
+     16,
+     8
+    ]
+   ]
+  },
+  {
+   "tile_id": 174,
+   "name": "chasm_15",
+   "column": 14,
+   "row": 10,
+   "category": "pool",
+   "group": "chasm_15",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 175,
+   "name": "bridge_v_top",
+   "column": 15,
+   "row": 10,
+   "category": "bridge",
+   "group": "bridge_v",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 176,
+   "name": "bridge_h_left",
+   "column": 0,
+   "row": 11,
+   "category": "bridge",
+   "group": "bridge_h",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 177,
+   "name": "bridge_h",
+   "column": 1,
+   "row": 11,
+   "category": "bridge",
+   "group": "bridge_h",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 178,
+   "name": "bridge_h_right",
+   "column": 2,
+   "row": 11,
+   "category": "bridge",
+   "group": "bridge_h",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 191,
+   "name": "bridge_v",
+   "column": 15,
+   "row": 11,
+   "category": "bridge",
+   "group": "bridge_v",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 207,
+   "name": "bridge_v_bottom",
+   "column": 15,
+   "row": 12,
+   "category": "bridge",
+   "group": "bridge_v",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 208,
+   "name": "spikes",
+   "column": 0,
+   "row": 13,
+   "category": "trap",
+   "group": "spikes",
+   "solid": false,
+   "animation": "spikes",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 209,
+   "name": "spikes_f1",
+   "column": 1,
+   "row": 13,
+   "category": "trap",
+   "group": "spikes",
+   "solid": false,
+   "animation": "spikes",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 210,
+   "name": "spikes_f2",
+   "column": 2,
+   "row": 13,
+   "category": "trap",
+   "group": "spikes",
+   "solid": false,
+   "animation": "spikes",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 211,
+   "name": "spikes_f3",
+   "column": 3,
+   "row": 13,
+   "category": "trap",
+   "group": "spikes",
+   "solid": false,
+   "animation": "spikes",
+   "anim_frame": 3,
+   "collision": []
+  },
+  {
+   "tile_id": 212,
+   "name": "fire_vent",
+   "column": 4,
+   "row": 13,
+   "category": "trap",
+   "group": "fire_vent",
+   "solid": false,
+   "animation": "fire_vent",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 213,
+   "name": "fire_vent_f1",
+   "column": 5,
+   "row": 13,
+   "category": "trap",
+   "group": "fire_vent",
+   "solid": false,
+   "animation": "fire_vent",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 214,
+   "name": "fire_vent_f2",
+   "column": 6,
+   "row": 13,
+   "category": "trap",
+   "group": "fire_vent",
+   "solid": false,
+   "animation": "fire_vent",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 215,
+   "name": "saw_trap",
+   "column": 7,
+   "row": 13,
+   "category": "trap",
+   "group": "saw_trap",
+   "solid": false,
+   "animation": "saw_trap",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 216,
+   "name": "saw_trap_f1",
+   "column": 8,
+   "row": 13,
+   "category": "trap",
+   "group": "saw_trap",
+   "solid": false,
+   "animation": "saw_trap",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 217,
+   "name": "saw_trap_f2",
+   "column": 9,
+   "row": 13,
+   "category": "trap",
+   "group": "saw_trap",
+   "solid": false,
+   "animation": "saw_trap",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 218,
+   "name": "rune_trap",
+   "column": 10,
+   "row": 13,
+   "category": "trap",
+   "group": "rune_trap",
+   "solid": false,
+   "animation": "rune_trap",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 219,
+   "name": "rune_trap_f1",
+   "column": 11,
+   "row": 13,
+   "category": "trap",
+   "group": "rune_trap",
+   "solid": false,
+   "animation": "rune_trap",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 220,
+   "name": "rune_trap_f2",
+   "column": 12,
+   "row": 13,
+   "category": "trap",
+   "group": "rune_trap",
+   "solid": false,
+   "animation": "rune_trap",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 221,
+   "name": "pressure_plate",
+   "column": 13,
+   "row": 13,
+   "category": "trap",
+   "group": "pressure_plate",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 222,
+   "name": "pressure_plate_down",
+   "column": 14,
+   "row": 13,
+   "category": "trap",
+   "group": "pressure_plate_down",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 223,
+   "name": "lever_left",
+   "column": 15,
+   "row": 13,
+   "category": "lever",
+   "group": "lever_left",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     2,
+     1,
+     11,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 224,
+   "name": "lever_right",
+   "column": 0,
+   "row": 14,
+   "category": "lever",
+   "group": "lever_right",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     3,
+     1,
+     11,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 225,
+   "name": "wall_lever_up",
+   "column": 1,
+   "row": 14,
+   "category": "wall_decor",
+   "group": "wall_lever_up",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 226,
+   "name": "wall_lever_down",
+   "column": 2,
+   "row": 14,
+   "category": "wall_decor",
+   "group": "wall_lever_down",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 227,
+   "name": "wall_button",
+   "column": 3,
+   "row": 14,
+   "category": "wall_decor",
+   "group": "wall_button",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 228,
+   "name": "wall_torch",
+   "column": 4,
+   "row": 14,
+   "category": "light",
+   "group": "wall_torch",
+   "solid": false,
+   "animation": "wall_torch",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 229,
+   "name": "wall_torch_f1",
+   "column": 5,
+   "row": 14,
+   "category": "light",
+   "group": "wall_torch",
+   "solid": false,
+   "animation": "wall_torch",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 230,
+   "name": "wall_torch_f2",
+   "column": 6,
+   "row": 14,
+   "category": "light",
+   "group": "wall_torch",
+   "solid": false,
+   "animation": "wall_torch",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 231,
+   "name": "brazier",
+   "column": 7,
+   "row": 14,
+   "category": "light",
+   "group": "brazier",
+   "solid": true,
+   "animation": "brazier",
+   "anim_frame": 0,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 232,
+   "name": "brazier_f1",
+   "column": 8,
+   "row": 14,
+   "category": "light",
+   "group": "brazier",
+   "solid": true,
+   "animation": "brazier",
+   "anim_frame": 1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 233,
+   "name": "brazier_f2",
+   "column": 9,
+   "row": 14,
+   "category": "light",
+   "group": "brazier",
+   "solid": true,
+   "animation": "brazier",
+   "anim_frame": 2,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 234,
+   "name": "brazier_ghost",
+   "column": 10,
+   "row": 14,
+   "category": "light",
+   "group": "brazier_ghost",
+   "solid": true,
+   "animation": "brazier_ghost",
+   "anim_frame": 0,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 235,
+   "name": "brazier_ghost_f1",
+   "column": 11,
+   "row": 14,
+   "category": "light",
+   "group": "brazier_ghost",
+   "solid": true,
+   "animation": "brazier_ghost",
+   "anim_frame": 1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 236,
+   "name": "brazier_ghost_f2",
+   "column": 12,
+   "row": 14,
+   "category": "light",
+   "group": "brazier_ghost",
+   "solid": true,
+   "animation": "brazier_ghost",
+   "anim_frame": 2,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 237,
+   "name": "candles",
+   "column": 13,
+   "row": 14,
+   "category": "light",
+   "group": "candles",
+   "solid": false,
+   "animation": "candles",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 238,
+   "name": "candles_f1",
+   "column": 14,
+   "row": 14,
+   "category": "light",
+   "group": "candles",
+   "solid": false,
+   "animation": "candles",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 239,
+   "name": "candles_f2",
+   "column": 15,
+   "row": 14,
+   "category": "light",
+   "group": "candles",
+   "solid": false,
+   "animation": "candles",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 240,
+   "name": "skull_candle",
+   "column": 0,
+   "row": 15,
+   "category": "light",
+   "group": "skull_candle",
+   "solid": false,
+   "animation": "skull_candle",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 241,
+   "name": "skull_candle_f1",
+   "column": 1,
+   "row": 15,
+   "category": "light",
+   "group": "skull_candle",
+   "solid": false,
+   "animation": "skull_candle",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 242,
+   "name": "skull_candle_f2",
+   "column": 2,
+   "row": 15,
+   "category": "light",
+   "group": "skull_candle",
+   "solid": false,
+   "animation": "skull_candle",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 243,
+   "name": "chest_wood",
+   "column": 3,
+   "row": 15,
+   "category": "chest",
+   "group": "chest_wood",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     14
+    ]
+   ]
+  },
+  {
+   "tile_id": 244,
+   "name": "chest_wood_open",
+   "column": 4,
+   "row": 15,
+   "category": "chest",
+   "group": "chest_wood_open",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 245,
+   "name": "chest_iron",
+   "column": 5,
+   "row": 15,
+   "category": "chest",
+   "group": "chest_iron",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     14
+    ]
+   ]
+  },
+  {
+   "tile_id": 246,
+   "name": "chest_iron_open",
+   "column": 6,
+   "row": 15,
+   "category": "chest",
+   "group": "chest_iron_open",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 247,
+   "name": "chest_gold",
+   "column": 7,
+   "row": 15,
+   "category": "chest",
+   "group": "chest_gold",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     14
+    ]
+   ]
+  },
+  {
+   "tile_id": 248,
+   "name": "chest_gold_open",
+   "column": 8,
+   "row": 15,
+   "category": "chest",
+   "group": "chest_gold_open",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 249,
+   "name": "mimic",
+   "column": 9,
+   "row": 15,
+   "category": "chest",
+   "group": "mimic",
+   "solid": true,
+   "animation": "mimic",
+   "anim_frame": 0,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 250,
+   "name": "mimic_f1",
+   "column": 10,
+   "row": 15,
+   "category": "chest",
+   "group": "mimic",
+   "solid": true,
+   "animation": "mimic",
+   "anim_frame": 1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 251,
+   "name": "barrel",
+   "column": 11,
+   "row": 15,
+   "category": "storage",
+   "group": "barrel",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 252,
+   "name": "barrel_broken",
+   "column": 12,
+   "row": 15,
+   "category": "storage",
+   "group": "barrel_broken",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 253,
+   "name": "crate",
+   "column": 13,
+   "row": 15,
+   "category": "storage",
+   "group": "crate",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     2,
+     14,
+     13
+    ]
+   ]
+  },
+  {
+   "tile_id": 254,
+   "name": "crate_broken",
+   "column": 14,
+   "row": 15,
+   "category": "storage",
+   "group": "crate_broken",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     2,
+     16,
+     13
+    ]
+   ]
+  },
+  {
+   "tile_id": 255,
+   "name": "urn",
+   "column": 15,
+   "row": 15,
+   "category": "storage",
+   "group": "urn",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     2,
+     1,
+     12,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 256,
+   "name": "urn_tall",
+   "column": 0,
+   "row": 16,
+   "category": "storage",
+   "group": "urn_tall",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 257,
+   "name": "urn_broken",
+   "column": 1,
+   "row": 16,
+   "category": "storage",
+   "group": "urn_broken",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 258,
+   "name": "skull",
+   "column": 2,
+   "row": 16,
+   "category": "bones",
+   "group": "skull",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 259,
+   "name": "skull_pile",
+   "column": 3,
+   "row": 16,
+   "category": "bones",
+   "group": "skull_pile",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     3,
+     14,
+     13
+    ]
+   ]
+  },
+  {
+   "tile_id": 260,
+   "name": "bones_scatter",
+   "column": 4,
+   "row": 16,
+   "category": "bones",
+   "group": "bones_scatter",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 261,
+   "name": "ribcage",
+   "column": 5,
+   "row": 16,
+   "category": "bones",
+   "group": "ribcage",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 262,
+   "name": "skeleton_l",
+   "column": 6,
+   "row": 16,
+   "category": "bones",
+   "group": "skeleton",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 263,
+   "name": "skeleton_r",
+   "column": 7,
+   "row": 16,
+   "category": "bones",
+   "group": "skeleton",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 264,
+   "name": "skull_pike",
+   "column": 8,
+   "row": 16,
+   "category": "bones",
+   "group": "skull_pike",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     4,
+     0,
+     8,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 265,
+   "name": "coffin_top",
+   "column": 9,
+   "row": 16,
+   "category": "crypt",
+   "group": "coffin",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 266,
+   "name": "coffin_open_top",
+   "column": 10,
+   "row": 16,
+   "category": "crypt",
+   "group": "coffin_open",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 267,
+   "name": "sarcophagus_top",
+   "column": 11,
+   "row": 16,
+   "category": "crypt",
+   "group": "sarcophagus",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 268,
+   "name": "tombstone",
+   "column": 12,
+   "row": 16,
+   "category": "crypt",
+   "group": "tombstone",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 269,
+   "name": "pillar_top",
+   "column": 13,
+   "row": 16,
+   "category": "pillar",
+   "group": "pillar",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 270,
+   "name": "pillar_marble_top",
+   "column": 14,
+   "row": 16,
+   "category": "pillar",
+   "group": "pillar_marble",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     1,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 271,
+   "name": "pillar_broken",
+   "column": 15,
+   "row": 16,
+   "category": "pillar",
+   "group": "pillar_broken",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 272,
+   "name": "statue_knight_top",
+   "column": 0,
+   "row": 17,
+   "category": "statue",
+   "group": "statue_knight",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 273,
+   "name": "statue_gargoyle",
+   "column": 1,
+   "row": 17,
+   "category": "statue",
+   "group": "statue_gargoyle",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 274,
+   "name": "throne_top",
+   "column": 2,
+   "row": 17,
+   "category": "furniture",
+   "group": "throne",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 275,
+   "name": "altar_l",
+   "column": 3,
+   "row": 17,
+   "category": "furniture",
+   "group": "altar",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 276,
+   "name": "altar_r",
+   "column": 4,
+   "row": 17,
+   "category": "furniture",
+   "group": "altar",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 277,
+   "name": "altar_skull",
+   "column": 5,
+   "row": 17,
+   "category": "furniture",
+   "group": "altar_skull",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     2,
+     14,
+     14
+    ]
+   ]
+  },
+  {
+   "tile_id": 278,
+   "name": "orb_pedestal",
+   "column": 6,
+   "row": 17,
+   "category": "magic",
+   "group": "orb_pedestal",
+   "solid": true,
+   "animation": "orb_pedestal",
+   "anim_frame": 0,
+   "collision": [
+    [
+     0,
+     1,
+     15,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 279,
+   "name": "orb_pedestal_f1",
+   "column": 7,
+   "row": 17,
+   "category": "magic",
+   "group": "orb_pedestal",
+   "solid": true,
+   "animation": "orb_pedestal",
+   "anim_frame": 1,
+   "collision": [
+    [
+     1,
+     1,
+     15,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 280,
+   "name": "orb_pedestal_f2",
+   "column": 8,
+   "row": 17,
+   "category": "magic",
+   "group": "orb_pedestal",
+   "solid": true,
+   "animation": "orb_pedestal",
+   "anim_frame": 2,
+   "collision": [
+    [
+     0,
+     0,
+     15,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 281,
+   "name": "coffin_bottom",
+   "column": 9,
+   "row": 17,
+   "category": "crypt",
+   "group": "coffin",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 282,
+   "name": "coffin_open_bottom",
+   "column": 10,
+   "row": 17,
+   "category": "crypt",
+   "group": "coffin_open",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 283,
+   "name": "sarcophagus_bottom",
+   "column": 11,
+   "row": 17,
+   "category": "crypt",
+   "group": "sarcophagus",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 284,
+   "name": "bars",
+   "column": 12,
+   "row": 17,
+   "category": "bars",
+   "group": "bars",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     1,
+     16,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 285,
+   "name": "pillar_bottom",
+   "column": 13,
+   "row": 17,
+   "category": "pillar",
+   "group": "pillar",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 286,
+   "name": "pillar_marble_bottom",
+   "column": 14,
+   "row": 17,
+   "category": "pillar",
+   "group": "pillar_marble",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 287,
+   "name": "bars_door",
+   "column": 15,
+   "row": 17,
+   "category": "bars",
+   "group": "bars_door",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     1,
+     16,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 288,
+   "name": "statue_knight_bottom",
+   "column": 0,
+   "row": 18,
+   "category": "statue",
+   "group": "statue_knight",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 289,
+   "name": "bars_door_open",
+   "column": 1,
+   "row": 18,
+   "category": "bars",
+   "group": "bars_door_open",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 290,
+   "name": "throne_bottom",
+   "column": 2,
+   "row": 18,
+   "category": "furniture",
+   "group": "throne",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     15
+    ]
+   ]
+  },
+  {
+   "tile_id": 291,
+   "name": "cage_hanging_top",
+   "column": 3,
+   "row": 18,
+   "category": "bars",
+   "group": "cage_hanging",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 292,
+   "name": "cage",
+   "column": 4,
+   "row": 18,
+   "category": "bars",
+   "group": "cage",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     0,
+     0,
+     16,
+     16
+    ]
+   ]
+  },
+  {
+   "tile_id": 293,
+   "name": "banner_red",
+   "column": 5,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "banner_red",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 294,
+   "name": "banner_skull",
+   "column": 6,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "banner_skull",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 295,
+   "name": "banner_torn",
+   "column": 7,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "banner_torn",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 296,
+   "name": "wall_chains",
+   "column": 8,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "wall_chains",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 297,
+   "name": "wall_shackles",
+   "column": 9,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "wall_shackles",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 298,
+   "name": "skull_trophy",
+   "column": 10,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "skull_trophy",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 299,
+   "name": "wall_vent",
+   "column": 11,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "wall_vent",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 300,
+   "name": "dart_trap",
+   "column": 12,
+   "row": 18,
+   "category": "wall_decor",
+   "group": "dart_trap",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 301,
+   "name": "cobweb_tl",
+   "column": 13,
+   "row": 18,
+   "category": "decal",
+   "group": "cobweb_tl",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 302,
+   "name": "cobweb_tr",
+   "column": 14,
+   "row": 18,
+   "category": "decal",
+   "group": "cobweb_tr",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 303,
+   "name": "puddle",
+   "column": 15,
+   "row": 18,
+   "category": "decal",
+   "group": "puddle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 304,
+   "name": "moss_patch",
+   "column": 0,
+   "row": 19,
+   "category": "decal",
+   "group": "moss_patch",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 305,
+   "name": "floor_cracks",
+   "column": 1,
+   "row": 19,
+   "category": "decal",
+   "group": "floor_cracks",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 306,
+   "name": "dried_stain",
+   "column": 2,
+   "row": 19,
+   "category": "decal",
+   "group": "dried_stain",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 307,
+   "name": "cage_hanging_bottom",
+   "column": 3,
+   "row": 19,
+   "category": "bars",
+   "group": "cage_hanging",
+   "solid": true,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": [
+    [
+     1,
+     0,
+     14,
+     14
+    ]
+   ]
+  },
+  {
+   "tile_id": 308,
+   "name": "floor_chains",
+   "column": 4,
+   "row": 19,
+   "category": "decal",
+   "group": "floor_chains",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 309,
+   "name": "rubble_small",
+   "column": 5,
+   "row": 19,
+   "category": "debris",
+   "group": "rubble_small",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 310,
+   "name": "straw_pile",
+   "column": 6,
+   "row": 19,
+   "category": "debris",
+   "group": "straw_pile",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 311,
+   "name": "ritual_circle_00",
+   "column": 7,
+   "row": 19,
+   "category": "decal",
+   "group": "ritual_circle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 312,
+   "name": "ritual_circle_01",
+   "column": 8,
+   "row": 19,
+   "category": "decal",
+   "group": "ritual_circle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 313,
+   "name": "carpet_royal_00",
+   "column": 9,
+   "row": 19,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 314,
+   "name": "carpet_royal_01",
+   "column": 10,
+   "row": 19,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 315,
+   "name": "carpet_royal_02",
+   "column": 11,
+   "row": 19,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 316,
+   "name": "stairs_down",
+   "column": 12,
+   "row": 19,
+   "category": "stairs",
+   "group": "stairs_down",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 317,
+   "name": "stairs_up_top",
+   "column": 13,
+   "row": 19,
+   "category": "stairs",
+   "group": "stairs_up",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 318,
+   "name": "pit_hole",
+   "column": 14,
+   "row": 19,
+   "category": "stairs",
+   "group": "pit_hole",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 319,
+   "name": "ladder_hole",
+   "column": 15,
+   "row": 19,
+   "category": "stairs",
+   "group": "ladder_hole",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 320,
+   "name": "key_iron",
+   "column": 0,
+   "row": 20,
+   "category": "item",
+   "group": "key_iron",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 321,
+   "name": "key_gold",
+   "column": 1,
+   "row": 20,
+   "category": "item",
+   "group": "key_gold",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 322,
+   "name": "coins",
+   "column": 2,
+   "row": 20,
+   "category": "item",
+   "group": "coins",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 323,
+   "name": "gems",
+   "column": 3,
+   "row": 20,
+   "category": "item",
+   "group": "gems",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 324,
+   "name": "potion_red",
+   "column": 4,
+   "row": 20,
+   "category": "item",
+   "group": "potion_red",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 325,
+   "name": "potion_green",
+   "column": 5,
+   "row": 20,
+   "category": "item",
+   "group": "potion_green",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 326,
+   "name": "potion_blue",
+   "column": 6,
+   "row": 20,
+   "category": "item",
+   "group": "potion_blue",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 327,
+   "name": "ritual_circle_10",
+   "column": 7,
+   "row": 20,
+   "category": "decal",
+   "group": "ritual_circle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 328,
+   "name": "ritual_circle_11",
+   "column": 8,
+   "row": 20,
+   "category": "decal",
+   "group": "ritual_circle",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 329,
+   "name": "carpet_royal_10",
+   "column": 9,
+   "row": 20,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 330,
+   "name": "carpet_royal_11",
+   "column": 10,
+   "row": 20,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 331,
+   "name": "carpet_royal_12",
+   "column": 11,
+   "row": 20,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 332,
+   "name": "scroll",
+   "column": 12,
+   "row": 20,
+   "category": "item",
+   "group": "scroll",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 333,
+   "name": "stairs_up_bottom",
+   "column": 13,
+   "row": 20,
+   "category": "stairs",
+   "group": "stairs_up",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 334,
+   "name": "spellbook",
+   "column": 14,
+   "row": 20,
+   "category": "item",
+   "group": "spellbook",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 335,
+   "name": "crown",
+   "column": 15,
+   "row": 20,
+   "category": "item",
+   "group": "crown",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 336,
+   "name": "goblet",
+   "column": 0,
+   "row": 21,
+   "category": "item",
+   "group": "goblet",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 337,
+   "name": "sword",
+   "column": 1,
+   "row": 21,
+   "category": "item",
+   "group": "sword",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 338,
+   "name": "portal_00",
+   "column": 2,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_00",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 339,
+   "name": "portal_00_f1",
+   "column": 3,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_00",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 340,
+   "name": "portal_00_f2",
+   "column": 4,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_00",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 341,
+   "name": "portal_01",
+   "column": 5,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_01",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 342,
+   "name": "portal_01_f1",
+   "column": 6,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_01",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 343,
+   "name": "portal_01_f2",
+   "column": 7,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_01",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 345,
+   "name": "carpet_royal_20",
+   "column": 9,
+   "row": 21,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 346,
+   "name": "carpet_royal_21",
+   "column": 10,
+   "row": 21,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 347,
+   "name": "carpet_royal_22",
+   "column": 11,
+   "row": 21,
+   "category": "rug",
+   "group": "carpet_royal",
+   "solid": false,
+   "animation": "",
+   "anim_frame": -1,
+   "collision": []
+  },
+  {
+   "tile_id": 348,
+   "name": "portal_10",
+   "column": 12,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_10",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 349,
+   "name": "portal_10_f1",
+   "column": 13,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_10",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 350,
+   "name": "portal_10_f2",
+   "column": 14,
+   "row": 21,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_10",
+   "anim_frame": 2,
+   "collision": []
+  },
+  {
+   "tile_id": 352,
+   "name": "portal_11",
+   "column": 0,
+   "row": 22,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_11",
+   "anim_frame": 0,
+   "collision": []
+  },
+  {
+   "tile_id": 353,
+   "name": "portal_11_f1",
+   "column": 1,
+   "row": 22,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_11",
+   "anim_frame": 1,
+   "collision": []
+  },
+  {
+   "tile_id": 354,
+   "name": "portal_11_f2",
+   "column": 2,
+   "row": 22,
+   "category": "magic",
+   "group": "portal",
+   "solid": false,
+   "animation": "portal_11",
+   "anim_frame": 2,
+   "collision": []
+  }
+ ]
+}

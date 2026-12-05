@@ -1,0 +1,196 @@
+{
+ "palette_only_larchrow32": {
+  "passed": true,
+  "files_checked": 314,
+  "off_palette_colours": []
+ },
+ "no_semi_transparent_pixels": {
+  "passed": true,
+  "semi_pixels": 0
+ },
+ "sheet_and_tile_sizes": {
+  "passed": true,
+  "sheet_1x": [
+   256,
+   368
+  ],
+  "sheet_3x": [
+   768,
+   1104
+  ],
+  "three_x_is_exact_nearest_upscale": true,
+  "all_single_tiles_16x16": true
+ },
+ "tile_count_and_index_consistency": {
+  "passed": true,
+  "tiles": 309,
+  "json_tiles": 309,
+  "tile_pngs": 309,
+  "mismatching": [],
+  "unused_cells_transparent": true
+ },
+ "categories": {
+  "floor": 13,
+  "wall_cap": 30,
+  "wall_face": 52,
+  "pool": 63,
+  "bridge": 6,
+  "trap": 15,
+  "lever": 2,
+  "wall_decor": 11,
+  "light": 15,
+  "chest": 8,
+  "storage": 7,
+  "bones": 7,
+  "crypt": 7,
+  "pillar": 5,
+  "statue": 3,
+  "furniture": 5,
+  "magic": 15,
+  "bars": 6,
+  "decal": 11,
+  "debris": 2,
+  "rug": 9,
+  "stairs": 5,
+  "item": 12
+ },
+ "closed_1px_outline": {
+  "passed": true,
+  "tiles_without_closed_outline": [],
+  "exempt_category": "decal",
+  "exempt_tiles": [
+   "cobweb_tl",
+   "cobweb_tr",
+   "dried_stain",
+   "floor_chains",
+   "floor_cracks",
+   "moss_patch",
+   "puddle",
+   "ritual_circle_00",
+   "ritual_circle_01",
+   "ritual_circle_10",
+   "ritual_circle_11"
+  ]
+ },
+ "floors_wall_faces_full_pools_opaque": {
+  "passed": true,
+  "non_opaque": []
+ },
+ "wang_autotiles_complete_and_seamless": {
+  "passed": true,
+  "sets": 6,
+  "tiles_per_set": 15,
+  "seam_errors": [],
+  "random_maps_per_set": 40,
+  "pixel_diffs_vs_global_render": {
+   "cap_dungeon": 0,
+   "cap_crypt": 0,
+   "pool_water": 0,
+   "pool_acid": 0,
+   "pool_lava": 0,
+   "chasm": 0
+  }
+ },
+ "animated_pool_frames_keep_edges": {
+  "passed": true,
+  "bad": []
+ },
+ "multi_tile_objects_and_animations": {
+  "passed": true,
+  "multi_tile_objects": 21,
+  "animations": 18,
+  "frames_total": 51,
+  "bad_groups": [],
+  "bad_anims": []
+ },
+ "collision_shapes": {
+  "passed": true,
+  "solid_tiles": 176,
+  "walkable_tiles": 133,
+  "doors_arches_walkable": true,
+  "gates_and_locked_cell_door_solid": true,
+  "decals_items_bridges_floors_walkable": true,
+  "pools_chasm_walls_solid": true
+ },
+ "tiled_tsx_tmx_valid": {
+  "passed": true,
+  "tsx_tilecount": 368,
+  "named_tiles": 309,
+  "tiles_with_collision": 176,
+  "animated": 18,
+  "tmx_size": [
+   56,
+   34
+  ],
+  "layers": {
+   "Floor": 1904,
+   "Decals": 50,
+   "Pools": 174,
+   "Walls": 424,
+   "Objects": 154,
+   "Items": 42,
+   "WallTops": 712
+  },
+  "distinct_tiles_used": 227,
+  "pytmx": "pytmx loaded: 56x34, 7 layers"
+ },
+ "example_map_uses_share_of_tiles": 0.735,
+ "tiled_cli_crosscheck": {
+  "passed": true,
+  "tmxrasterizer_vs_preview_pixel_diff": 0,
+  "tiled_export_tilecount": 368,
+  "tiled_wangsets": [
+   [
+    "wall caps",
+    "corner",
+    2,
+    30
+   ],
+   [
+    "pools",
+    "corner",
+    4,
+    60
+   ]
+  ],
+  "tiled_animated_tiles": 18
+ },
+ "godot4_tres_and_demo_scene_load": {
+  "passed": true,
+  "check": "CHECK tiles=276 animated=18 with_collision=166 named=276 physics_layers=1 terrain_sets=2 cap_full=4 cap_edges=12 pool_full=4 pool_edges=12 tex=(256, 368) scene_layers_match=true Floor=1904 Decals=50 Pools=174 Walls=424 Objects=154 Items=42 WallTops=712",
+  "errors": [],
+  "godot": "4.3-stable",
+  "expected": {
+   "tiles": 276,
+   "anims": 18,
+   "coll": 166,
+   "layers": {
+    "Floor": 1904,
+    "Decals": 50,
+    "Pools": 174,
+    "Walls": 424,
+    "Objects": 154,
+    "Items": 42,
+    "WallTops": 712
+   }
+  }
+ },
+ "package_files_covers_screenshots": {
+  "passed": true,
+  "missing": [],
+  "screenshots": [
+   "01_throne_hall_1280x720.png",
+   "02_treasury_1280x720.png",
+   "03_crypt_1280x720.png",
+   "04_trap_hall_1280x720.png",
+   "05_tilesheet_1280x720.png"
+  ]
+ },
+ "summary": {
+  "all_passed": true,
+  "checks": 14,
+  "passed": 14,
+  "tiles": 309,
+  "animations": 18
+ }
+}

@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://cjcqyrycq1tiw"]
+
+[ext_resource type="Script" uid="uid://cqhiw5x8of8g7" path="res://scripts/title_screen.gd" id="1_title"]
+[ext_resource type="Texture2D" uid="uid://d1g1ikt1rib5e" path="res://assests/images/UI/MenuButtons/EasyIcon.png" id="2_easy_icon"]
+[ext_resource type="Texture2D" uid="uid://bp5vrho6mrvwe" path="res://assests/images/UI/MenuButtons/NormalIcon.png" id="3_normal_icon"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+content_margin_left = 42.0
+content_margin_top = 38.0
+content_margin_right = 42.0
+content_margin_bottom = 38.0
+bg_color = Color(0.035, 0.045, 0.075, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.58, 0.66, 0.82, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
+content_margin_left = 18.0
+content_margin_top = 10.0
+content_margin_right = 18.0
+content_margin_bottom = 10.0
+bg_color = Color(0.11, 0.13, 0.19, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.66, 0.72, 0.86, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="TitleScreen" type="Control" unique_id=322459420]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_title")
+
+[node name="Background" type="ColorRect" parent="." unique_id=862998825]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.008, 0.012, 0.025, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1328264081]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="CenterContainer" unique_id=1029478664]
+custom_minimum_size = Vector2(620, 560)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Content" type="VBoxContainer" parent="CenterContainer/Panel" unique_id=1373063234]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="CenterContainer/Panel/Content" unique_id=1631127800]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "ECHOLOCATION"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="CenterContainer/Panel/Content" unique_id=512590313]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.67, 0.74, 0.89, 1)
+theme_override_font_sizes/font_size = 19
+text = "How much can you see?"
+horizontal_alignment = 1
+
+[node name="DifficultyHeading" type="Label" parent="CenterContainer/Panel/Content" unique_id=525892656]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.78, 0.38, 1)
+theme_override_font_sizes/font_size = 23
+text = "CHOOSE DIFFICULTY"
+horizontal_alignment = 1
+
+[node name="EasyButton" type="Button" parent="CenterContainer/Panel/Content" unique_id=1617005715]
+custom_minimum_size = Vector2(500, 82)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button")
+text = "EASY"
+icon = ExtResource("2_easy_icon")
+expand_icon = true
+
+[node name="EasyDescription" type="Label" parent="CenterContainer/Panel/Content" unique_id=1493543840]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.78, 0.9, 1)
+theme_override_font_sizes/font_size = 16
+text = "For people who need help finding their way."
+horizontal_alignment = 1
+
+[node name="NormalButton" type="Button" parent="CenterContainer/Panel/Content" unique_id=687134667]
+custom_minimum_size = Vector2(500, 82)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button")
+text = "NORMAL"
+icon = ExtResource("3_normal_icon")
+expand_icon = true
+
+[node name="NormalDescription" type="Label" parent="CenterContainer/Panel/Content" unique_id=867867031]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.78, 0.9, 1)
+theme_override_font_sizes/font_size = 16
+text = "Find your own way using echolocation."
+horizontal_alignment = 1
+
+[connection signal="pressed" from="CenterContainer/Panel/Content/EasyButton" to="." method="_on_easy_pressed"]
+[connection signal="pressed" from="CenterContainer/Panel/Content/NormalButton" to="." method="_on_normal_pressed"]
